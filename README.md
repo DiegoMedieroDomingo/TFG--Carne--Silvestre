@@ -28,7 +28,7 @@ Todos los datos están en `Data/Datos Brutos/Datos Gobierno/`.
 | Datacomex | Exportaciones e importaciones de carne de caza | 2005-2025 (años sueltos) | [DataComex](https://datacomex.comercio.es/) |
 | Ine Ipc | Evolución del precio de la carne para el consumidor | 2002-2025 | [INE](https://www.ine.es/dyngs/INEbase/es/operacion.htm?c=Estadistica_C&cid=1254736176802&menu=resultados&idp=1254735976607) |
 
-Sobre los archivos de Datacomex: `DataComex_caza por países.xlsx` tiene los totales en millones de €, `DataComex_ caza en kg.xlsx` los mismos totales en kilos y `DataComex_caza en €.xlsx` el detalle por países.
+Sobre los archivos de Datacomex: `DataComex_caza en €.xlsx` tiene los totales en millones de €, `DataComex_ caza en kg.xlsx` los mismos totales en kilos y `DataComex_caza por países.xlsx` el detalle por países.
 
 ## Notas
 
