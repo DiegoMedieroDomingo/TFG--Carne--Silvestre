@@ -1,7 +1,7 @@
 # TFG – Carne silvestre en España
 
 Trabajo de Fin de Grado del Grado en Business Analytics (Universidad Francisco de Vitoria, curso 2026-27).
-Autor: Diego Mediero Domingo
+Diego Mediero Domingo
 
 El objetivo del trabajo es analizar por qué la carne silvestre (ciervo, jabalí, gamo, corzo…) apenas aparece en los restaurantes españoles frente a la vaca, el cerdo y el pollo, y qué haría falta para que llegara a ellos.
 
