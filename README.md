@@ -33,5 +33,4 @@ Sobre los archivos de Datacomex: `DataComex_caza en €.xlsx` tiene los totales 
 ## Notas
 
 - Cada fuente usa unidades distintas (kg, toneladas, €/100 kg, índices…), así que habrá que homogeneizarlas en la limpieza.
-- La carne silvestre no aparece por separado en el consumo de los hogares ni en el IPC: está mezclada dentro de «otras carnes».
-- Datos descargados entre el 19 y el 24 de noviembre de 2026.
+- La carne silvestre no aparece por separado en el consumo de los hogares ni en el IPC: está mezclada dentro de "otras carnes".
