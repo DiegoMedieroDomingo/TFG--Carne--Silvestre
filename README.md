@@ -26,7 +26,7 @@ Todos los datos están en `Data/Datos Brutos/Datos Gobierno/`.
 | Mapa Panel Hogares | Consumo de alimentos en los hogares | 2000, 2015, 2021-2025 | [MAPA](https://www.mapa.gob.es/es/alimentacion/temas/consumo-tendencias/panel-de-consumo-alimentario/series-anuales/default.aspx) |
 | Mapa Panel Extradomestico | Consumo fuera de casa (restaurantes, bares…) por tipo de carne | 2025 y 1.er semestre 2026 | [MAPA](https://www.mapa.gob.es/es/alimentacion/temas/consumo-tendencias/panel-de-consumo-alimentario/series-anuales-datos-consumo-extradomestico) |
 | Datacomex | Exportaciones e importaciones de carne de caza | 2005-2025 (años sueltos) | [DataComex](https://datacomex.comercio.es/) |
-| Ine Ipc | Evolución del precio de la carne para el consumidor | 2002-2025 | [INE](https://www.ine.es/dyngs/INEbase/es/operacion.htm?c=Estadistica_C&cid=1254736176802&menu=resultados&idp=1254735976607) |
+| Ine IPC | Evolución del precio de la carne para el consumidor | 2002-2025 | [INE](https://www.ine.es/dyngs/INEbase/es/operacion.htm?c=Estadistica_C&cid=1254736176802&menu=resultados&idp=1254735976607) |
 
 Sobre los archivos de Datacomex: `DataComex_caza en €.xlsx` tiene los totales en millones de €, `DataComex_ caza en kg.xlsx` los mismos totales en kilos y `DataComex_caza por países.xlsx` el detalle por países.
 
